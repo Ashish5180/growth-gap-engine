@@ -1,0 +1,205 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --bg: #f6f8f7;
+  --rail: #edf2f0;
+  --surface: #ffffff;
+  --surface-subtle: #f8faf9;
+  --border: #dfe6e3;
+  --border-strong: #c5d0cc;
+  --ink: #132120;
+  --ink-muted: #4a5e5b;
+  --ink-subtle: #647874;
+  --accent: #0f4c4c;
+  --accent-hover: #0a3838;
+  --accent-soft: #e4efef;
+  --verified: #0f6f5c;
+  --verified-bg: #eaf7f3;
+  --verified-border: #b6e3d6;
+  --review: #92400e;
+  --review-bg: #fef7e6;
+  --review-border: #f3d79b;
+  --danger: #9f1d1d;
+  --danger-bg: #fdf1f1;
+  --danger-border: #f5c2c2;
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--ink);
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, monospace;
+}
+
+::selection {
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  caret-color: var(--accent);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+/* Accessible underline tabs */
+[role="tab"] {
+  position: relative;
+  transition: color 150ms ease;
+}
+
+[role="tab"][aria-selected="true"] {
+  color: var(--accent);
+}
+
+[role="tab"][aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px 0;
+  border-block-end: 2px solid var(--accent);
+}
+
+/* Native modal dialog containment */
+dialog:modal {
+  overscroll-behavior: contain;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgb(19 33 32 / 0.28);
+  backdrop-filter: blur(2px);
+}
+
+dialog.drawer-dialog {
+  margin: 0 0 0 auto;
+  max-height: 100dvh;
+  height: 100dvh;
+  width: min(500px, 100vw);
+  max-width: 100vw;
+  border-radius: 0;
+  border-inline-end: none;
+  border-block: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.drawer-dialog[open] {
+    animation: drawer-slide-in 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+@keyframes drawer-slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive comparison matrix table */
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  max-block-size: min(620px, 72vh);
+  container-type: inline-size;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.matrix-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.matrix-table thead th {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+  background: var(--rail);
+  border-block-end: 1px solid var(--border);
+}
+
+.matrix-table tbody th {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  background: var(--surface-subtle);
+  border-inline-end: 1px solid var(--border);
+}
+
+.matrix-table thead th:first-child {
+  inset-inline-start: 0;
+  z-index: 3;
+  border-inline-end: 1px solid var(--border);
+}
+
+@container (width < 640px) {
+  .matrix-table,
+  .matrix-table thead,
+  .matrix-table tbody,
+  .matrix-table tr,
+  .matrix-table th,
+  .matrix-table td {
+    display: block;
+  }
+
+  .matrix-table thead {
+    display: none;
+  }
+
+  .matrix-table tbody tr {
+    margin: 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .matrix-table tbody th {
+    position: static;
+    border-inline-end: none;
+    border-block-end: 1px solid var(--border);
+    background: var(--rail);
+  }
+
+  .matrix-table td {
+    border-block-end: 1px solid var(--border);
+  }
+
+  .matrix-table td:last-child {
+    border-block-end: none;
+  }
+
+  .matrix-table td::before {
+    content: attr(data-col-label) ": ";
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--ink-subtle);
+    margin-block-end: 0.25rem;
+  }
+}

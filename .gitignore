@@ -1,0 +1,29 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Runtime artifacts & OS files
+poc-03-growth-gap/runs/
+.DS_Store
+*.pem
+npm-debug.log*
+yarn-error.log*

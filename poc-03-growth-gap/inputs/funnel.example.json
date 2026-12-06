@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "product_id": "demo-photo-editor",
+  "cohort_window": "2026-10-01 to 2026-10-31",
+  "source_provenance": "POC 02 synthetic example funnel (not live company data)",
+  "sessions": 4200,
+  "first_opens": 840,
+  "activations": 310,
+  "paid_conversions": 22,
+  "top_channels": ["organic_search", "direct"],
+  "limitations": ["Illustrative POC 02 schema fixture only."]
+}

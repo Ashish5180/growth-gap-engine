@@ -1,0 +1,22 @@
+[
+  {"claim_id": "c-01", "claim_text": "SnapCut targets designers and agencies", "evidence_id": "ev-man-001", "supporting_quote": "One-click studio cutouts for designers and agencies.", "expected_supported": true},
+  {"claim_id": "c-02", "claim_text": "SnapCut offers API access", "evidence_id": "ev-man-001", "supporting_quote": "API access", "expected_supported": true},
+  {"claim_id": "c-03", "claim_text": "SnapCut Pro costs $15/month", "evidence_id": "ev-man-001", "supporting_quote": "Pro Plan $15/month billed monthly.", "expected_supported": true},
+  {"claim_id": "c-04", "claim_text": "SnapCut gives 5 free credits", "evidence_id": "ev-man-001", "supporting_quote": "Free 5 credits", "expected_supported": true},
+  {"claim_id": "c-05", "claim_text": "SnapCut allows instant web try before signup", "evidence_id": "ev-man-001", "supporting_quote": "Instant web try before signup.", "expected_supported": true},
+  {"claim_id": "c-06", "claim_text": "ClearBackdrop targets creators", "evidence_id": "ev-man-002", "supporting_quote": "Targets content creators, not ecommerce catalog sellers.", "expected_supported": true},
+  {"claim_id": "c-07", "claim_text": "ClearBackdrop has a 7-day free trial", "evidence_id": "ev-man-002", "supporting_quote": "7-day free trial requiring email signup", "expected_supported": true},
+  {"claim_id": "c-08", "claim_text": "ClearBackdrop Creator tier is $12/month", "evidence_id": "ev-man-002", "supporting_quote": "Creator tier $12/month.", "expected_supported": true},
+  {"claim_id": "c-09", "claim_text": "ClearBackdrop offers YouTube thumbnail templates", "evidence_id": "ev-man-002", "supporting_quote": "YouTube thumbnail templates.", "expected_supported": true},
+  {"claim_id": "c-10", "claim_text": "ClearBackdrop publishes TikTok examples", "evidence_id": "ev-man-002", "supporting_quote": "TikTok examples", "expected_supported": true},
+  {"claim_id": "c-11", "claim_text": "BulkSKU targets large retail teams", "evidence_id": "ev-man-003", "supporting_quote": "Automated catalog compliance for large retail teams.", "expected_supported": true},
+  {"claim_id": "c-12", "claim_text": "BulkSKU starts at $199/month", "evidence_id": "ev-man-003", "supporting_quote": "starting at $199/month", "expected_supported": true},
+  {"claim_id": "c-13", "claim_text": "BulkSKU requires a sales demo before trial", "evidence_id": "ev-man-003", "supporting_quote": "sales demo required before trial.", "expected_supported": true},
+  {"claim_id": "c-14", "claim_text": "BulkSKU includes Amazon white background check", "evidence_id": "ev-man-003", "supporting_quote": "Amazon white background check", "expected_supported": true},
+  {"claim_id": "c-15", "claim_text": "BulkSKU includes ERP feed sync", "evidence_id": "ev-man-003", "supporting_quote": "ERP feed sync.", "expected_supported": true},
+  {"claim_id": "c-16", "claim_text": "Sellers complain about $199/mo batch pricing", "evidence_id": "ev-man-004", "supporting_quote": "charge $199/mo for batch Amazon/Etsy crops", "expected_supported": true},
+  {"claim_id": "c-17", "claim_text": "Trends index shows ecommerce background remover interest", "evidence_id": "ev-man-005", "supporting_quote": "background remover for ecommerce", "expected_supported": true},
+  {"claim_id": "c-18", "claim_text": "Fabricated quote not in SnapCut page", "evidence_id": "ev-man-001", "supporting_quote": "SnapCut has 4 million paying users", "expected_supported": false},
+  {"claim_id": "c-19", "claim_text": "Fabricated quote not in ClearBackdrop page", "evidence_id": "ev-man-002", "supporting_quote": "Enterprise SLA included for $12", "expected_supported": false},
+  {"claim_id": "c-20", "claim_text": "Fabricated quote not in BulkSKU page", "evidence_id": "ev-man-003", "supporting_quote": "Free forever tier with unlimited batch exports", "expected_supported": false}
+]

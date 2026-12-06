@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "product_id": "demo-photo-editor",
+  "name": "Demo Photo Editor",
+  "url": "https://example.com",
+  "category": "photo editing",
+  "market": "US",
+  "language": "en",
+  "features": [
+    "background removal",
+    "batch product resize",
+    "marketplace preset exports"
+  ],
+  "audience_hypotheses": [
+    "small online sellers",
+    "etsy and shopify merchants"
+  ],
+  "goal": "increase organic paying subscribers",
+  "budget_currency": "INR",
+  "cash_budget": 0,
+  "available_hours": 8,
+  "monetization_model": "freemium with watermark; Pro at $9/month",
+  "owned_channels": [
+    "marketing website",
+    "help center"
+  ]
+}

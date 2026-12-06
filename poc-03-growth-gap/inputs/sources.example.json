@@ -1,0 +1,68 @@
+{
+  "candidates": [
+    {
+      "competitor_id": "comp-01",
+      "name": "SnapCut Studio",
+      "url": "https://snapcut.example.com",
+      "competitor_type": "direct",
+      "relevance_reason": "AI background removal SaaS",
+      "urls": [],
+      "confirmed": true
+    },
+    {
+      "competitor_id": "comp-02",
+      "name": "ClearBackdrop Pro",
+      "url": "https://clearbackdrop.example.com",
+      "competitor_type": "direct",
+      "relevance_reason": "Creator-focused background cleanup tool",
+      "urls": [],
+      "confirmed": true
+    },
+    {
+      "competitor_id": "comp-03",
+      "name": "BulkSKU Imaging",
+      "url": "https://bulksku.example.com",
+      "competitor_type": "indirect",
+      "relevance_reason": "Enterprise catalog photo automation",
+      "urls": [],
+      "confirmed": true
+    }
+  ],
+  "local_snapshots": [
+    {
+      "entity_id": "comp-01",
+      "path": "snapshots/comp1.txt",
+      "source_url": "https://snapcut.example.com",
+      "source_type": "local_snapshot"
+    },
+    {
+      "entity_id": "comp-02",
+      "path": "snapshots/comp2.txt",
+      "source_url": "https://clearbackdrop.example.com",
+      "source_type": "local_snapshot"
+    },
+    {
+      "entity_id": "comp-03",
+      "path": "snapshots/comp3.txt",
+      "source_url": "https://bulksku.example.com",
+      "source_type": "local_snapshot"
+    }
+  ],
+  "manual_notes": [
+    {
+      "entity_id": "demo-photo-editor",
+      "source_url": "manual://voc/seller-threads",
+      "source_type": "voc_excerpt",
+      "excerpt": "Repeated seller complaints in ecommerce forums: 'Existing tools either charge $199/mo for batch Amazon/Etsy crops or force signup before testing one product SKU.'",
+      "limitations": ["Manual VoC sample; not a statistically representative survey."]
+    }
+  ],
+  "trends_csvs": [
+    {
+      "entity_id": "demo-photo-editor",
+      "path": "trends.example.csv",
+      "source_url": "manual://trends/demo-photo-editor",
+      "market": "US"
+    }
+  ]
+}
